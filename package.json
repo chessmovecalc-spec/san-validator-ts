@@ -1,0 +1,16 @@
+{
+  "name": "san-validator-ts",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript parser and validator for chess SAN (Standard Algebraic Notation) move strings, with plain-English explanations.",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "bin": { "san-explain": "dist/src/cli.js" },
+  "files": ["dist/src"],
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "npm run build && node --test dist/test/*.test.js"
+  },
+  "keywords": ["chess", "san", "algebraic-notation", "pgn", "typescript"],
+  "license": "MIT",
+  "devDependencies": { "typescript": "^5.6.0", "@types/node": "^22.0.0" }
+}
